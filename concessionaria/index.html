@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Frota - Concessionária Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🚗 Gestor de Frota Industrial</h1>
+
+    <div class="formulario">
+        <input
+            type="text"
+            id="marca"
+            placeholder="Digite a marca"
+            onkeyup="atualizarPreview()"
+        >
+
+        <input
+            type="text"
+            id="modelo"
+            placeholder="Digite o modelo"
+        >
+
+        <input
+            type="number"
+            id="ano"
+            placeholder="Digite o ano"
+        >
+
+        <p>
+            Preview da Marca:
+            <span id="preview">---</span>
+        </p>
+
+        <button onclick="fabricarCarro()">
+            Fabricar Carro
+        </button>
+    </div>
+
+    <h2>🏭 Pátio de Veículos</h2>
+
+    <div id="patio"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
